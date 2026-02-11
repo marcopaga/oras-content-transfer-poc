@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "content_id": "example-v2.0.0",
+    "version": "v2.0.0",
+    "created_at": "2026-02-10T02:00:00Z",
+    "created_by": "content-producer",
+    "environment": "development",
+    "description": "Major update - increased max_connections and restructured content items"
+  },
+  "payload": {
+    "type": "configuration",
+    "data": {
+      "settings": {
+        "feature_flags": {
+          "feature_a": true,
+          "feature_b": true,
+          "feature_c": true
+        },
+        "parameters": {
+          "max_connections": 200,
+          "timeout_seconds": 60
+        }
+      },
+      "content_items": [
+        {
+          "id": "item_001",
+          "name": "Sample Item 1 (Updated)",
+          "value": "Configuration value 1 - updated"
+        },
+        {
+          "id": "item_002",
+          "name": "Sample Item 2",
+          "value": "Configuration value 2"
+        },
+        {
+          "id": "item_003",
+          "name": "Sample Item 3",
+          "value": "Configuration value 3"
+        }
+      ]
+    }
+  }
+}

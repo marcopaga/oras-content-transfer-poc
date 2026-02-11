@@ -1,0 +1,17 @@
+{
+  "registry": {
+    "url": "localhost:5001",
+    "plain_http": true
+  },
+  "repository": {
+    "namespace": "poc",
+    "name": "content"
+  },
+  "artifact": {
+    "type": "application/vnd.poc.content.v1+json",
+    "default_annotations": {
+      "org.opencontainers.image.authors": "PoC Team",
+      "com.poc.environment": "development"
+    }
+  }
+}

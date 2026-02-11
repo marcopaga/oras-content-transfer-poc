@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "content_id": "example-v1.0.0",
+    "version": "v1.0.0",
+    "created_at": "2026-02-10T00:00:00Z",
+    "created_by": "content-producer",
+    "environment": "development",
+    "description": "Initial release - basic configuration"
+  },
+  "payload": {
+    "type": "configuration",
+    "data": {
+      "settings": {
+        "feature_flags": {
+          "feature_a": true,
+          "feature_b": false
+        },
+        "parameters": {
+          "max_connections": 100,
+          "timeout_seconds": 30
+        }
+      },
+      "content_items": [
+        {
+          "id": "item_001",
+          "name": "Sample Item 1",
+          "value": "Configuration value 1"
+        }
+      ]
+    }
+  }
+}

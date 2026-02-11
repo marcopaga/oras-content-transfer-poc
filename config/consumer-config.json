@@ -1,0 +1,18 @@
+{
+  "monitoring": {
+    "enabled": true,
+    "poll_interval_seconds": 30,
+    "auto_pull": true,
+    "registry_url": "localhost:5001",
+    "repository": "poc/content"
+  },
+  "retry": {
+    "max_attempts": 3,
+    "backoff_seconds": 5,
+    "backoff_multiplier": 2
+  },
+  "logging": {
+    "level": "info",
+    "file": "./data/consumer/logs/daemon.log"
+  }
+}

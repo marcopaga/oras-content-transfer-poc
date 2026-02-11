@@ -1,0 +1,30 @@
+# ORAS CLI binary (project-local installation)
+bin/
+
+# Registry data and runtime files
+data/registry/
+data/producer/staging/
+data/consumer/artifacts/
+data/consumer/state/
+data/consumer/logs/
+
+# Daemon PID files
+*.pid
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/

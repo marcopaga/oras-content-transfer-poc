@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:oras.land)",
+      "WebFetch(domain:github.com)",
+      "Bash(chmod:*)",
+      "Bash(pipenv:*)",
+      "Bash(ls:*)",
+      "Bash(./tests/continuous-demo.sh:*)",
+      "Bash(python3:*)",
+      "Bash(./scripts/producer/publish.sh:*)",
+      "Bash(./bin/oras repo tags:*)",
+      "Bash(./scripts/consumer/pull-artifact.sh:*)",
+      "Bash(./bin/oras manifest fetch:*)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true
+  }
+}
